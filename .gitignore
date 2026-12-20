@@ -1,8 +1,26 @@
-﻿__pycache__/
+﻿# Python
+__pycache__/
 *.py[cod]
-*.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
 .venv/
+.venv*/
 venv/
 env/
-*.egg-info/
+
+# Local database - every person creates their own account on first launch
+app.db
+*.db
+*.sqlite3
+
+# PyInstaller output
+build/
+dist/
+
+# Editors and OS files
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
